@@ -1,0 +1,22 @@
+# Current time Thu Feb 19 08:36:53 2026
+# Program = hdlclient
+# Id = "2025.1_1"
+# Version = "2025.02"
+# Date = "Feb 13 2025"
+# Platform = "linux_x86_64"
+# Signature = df1f3d74f8b334b58f5bdbb58cf46038
+# lib_addresses = ld-linux-x86-64.so.2=0x00007ffff7dcd000,libc.so.6=0x00007ffff3b41000,libdl.so.2=0x00007ffff51e5000
+# End of Stack Trace
+
+#  0 0x00007ffff7dceebb '<unknown (@0x7ffff7dceebb)>'
+#  1 0x00007ffff7de5541 '<unknown (@0x7ffff7de5541)>'
+#  2 0x00007ffff7dd3d34 '<unknown (@0x7ffff7dd3d34)>'
+#  3 0x00007ffff7dd4352 '<unknown (@0x7ffff7dd4352)>'
+#  4 0x00007ffff3cb9a94 '<unknown (@0x7ffff3cb9a94)>'
+#  5 0x00007ffff3cb9b53 '<unknown (@0x7ffff3cb9b53)>'
+#  6 0x00007ffff51e652e '<unknown (@0x7ffff51e652e)>'
+#  7 0x00007ffff51e60b8 '<unknown (@0x7ffff51e60b8)>'
+#  8 0x00000000033ee53c '<unknown (@0x33ee53c)>'
+#  9 0x000000000338f1cf '<unknown (@0x338f1cf)>'
+# 10 0x0000000003396760 '<unknown (@0x3396760)>'
+# 11 0x000000000336199f '<unknown (@0x336199f)>'

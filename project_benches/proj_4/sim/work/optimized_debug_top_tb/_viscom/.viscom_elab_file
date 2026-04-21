@@ -1,0 +1,1 @@
+/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 20988336 +acc top -o optimized_debug_top_tb +__betafsm

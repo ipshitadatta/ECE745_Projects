@@ -1,0 +1,11 @@
++TEST_TYPE=base               -sv_seed 123456
++TEST_TYPE=directed_fsmr      -sv_seed 100
++TEST_TYPE=directed_high      -sv_seed 200
++TEST_TYPE=directed_read_ack  -sv_seed 300
++TEST_TYPE=directed_data128   -sv_seed 400
++TEST_TYPE=directed_wb_gaps   -sv_seed 500
++TEST_TYPE=repeated_start     -sv_seed 600
++TEST_TYPE=abort_test         -sv_seed 700
++TEST_TYPE=random             -sv_seed 111
++TEST_TYPE=random             -sv_seed 222
++TEST_TYPE=random             -sv_seed 333

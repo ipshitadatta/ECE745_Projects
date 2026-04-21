@@ -1,0 +1,107 @@
+<!-- THIS IS TOOL GENERATED SESSION FILE. PLEASE DO NOT MODIFY THIS -->
+<!DOCTYPE visualizer_session>
+<session version="3" skip_do_file="0">
+ <app argc="9">
+  <argv value="vsim" pos="0"/>
+  <argv value="+onfinish+stop" pos="1"/>
+  <argv value="design.bin" pos="2"/>
+  <argv value="-do" pos="3"/>
+  <argv value="set IterationLimit 140000; set NoQuitOnFinish 1; coverage attribute -name TESTNAME -value test_top; coverage save -onexit test_top.ucdb; do wave.do" pos="4"/>
+  <argv value="-l" pos="5"/>
+  <argv value="run.log" pos="6"/>
+  <argv value="+designfile+design.bin" pos="7"/>
+  <argv value="+_sv_debug_+vsim-64-onfinishstop-classdebug-uvmcontrol=all-msgmodeboth-permit_unmatched_virtual_intf-sv_seed123456-msglimiterror-msglimitcount20-qwavedb=+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc-libqrun.out/work-visualizer=design.bin-statslogqrun.out/stats_logxQNFdvqrun_opt-appendlog" pos="8"/>
+ </app>
+ <window_config>
+  <expanded_mode enabled="true"/>
+  <dockareas right="450" top="115" left="217" bottom="266"/>
+  <taborder top="transcript+" left="files+structure+"/>
+  <activetab activewindow="transcript" top="transcript" left="structure"/>
+  <window geometry="AdnQywADAAD///0z///76P///gv///4L///9M///++j///4L///+C/////8AAAAABgD///0z///76P///gv///4L" type="files" windowstate="" visible="1" undocked="0" dock_location="left"/>
+  <window geometry="AdnQywADAAAAAAAAAAAAugAAANgAAALdAAAAAAAAALoAAADYAAAC3QAAAAAAAAAABgAAAAAAAAAAugAAANgAAALd" type="structure" windowstate="" visible="1" undocked="0" dock_location="left"/>
+  <window geometry="AdnQywADAAAAAAAAAAAAPAAABf8AAACuAAAAAAAAADwAAAX/AAAArgAAAAAAAAAABgAAAAAAAAAAPAAABf8AAACu" type="transcript" windowstate="" visible="1" undocked="0" dock_location="top"/>
+  <window geometry="AdnQywADAAAAAAAAAAAAFwAABf8AAAMvAAAACAAAAB8AAAS3AAAC2wAAAAACAAAABgAAAAAAAAAAFwAABf8AAAMv" type="rtl" windowstate="AAAA/wAAAAD9AAAAAwAAAAAAAADZAAACQ/wCAAAAAfwAAAC6AAACQwAAAHoBAAAe+gAAAAICAAAAA/sAAAAkAHQAZQBzAHQAYgBlAG4AYwBoAFUAdgBtAFcAaQBuAEMAbABzAAAAAAD/////AAAAWwD////7AAAACgBmAGkAbABlAHMBAAAAAP////8AAABbAP////sAAAASAHMAdAByAHUAYwB0AHUAcgBlAQAAAAD/////AAAAWwD///8AAAACAAAGAAAAAHP8AQAAAAH7AAAAFAB0AHIAYQBuAHMAYwByAGkAcAB0AQAAAAAAAAYAAAAAYgD///8AAAADAAAAAAAAAQr8AQAAAAH7AAAAKABXAGEAdgBlADAAXwB3AGEAdgBlAEYAbwByAG0AVwBpAG4AQwBsAHMDAAAASAAAAEgAAAQ0AAACaAAABRwAAAJDAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAYAAAAoAE0AYQBpAG4AXwBIAGkAcwB0AG8AcgB5AF8AVABvAG8AbABCAGEAcgEAAAAA/////wAAAAAAAAAAAAAAJABSAFQATABfAFcAaQBuAGQAbwB3AF8AVABvAG8AbABCAGEAcgEAAACW/////wAAAAAAAAAAAAAANgBHAEkARABfAFMAcgBjAFYAaQBlAHcAXwBPAHAAdABpAG8AbgBzAF8AVABvAG8AbABCAGEAcgEAAAEr/////wAAAAAAAAAAAAAARgBHAEkARABfAE0AYQBpAG4AUwByAGMAVwBpAG4AZABvAHcAXwBUAGkAbQBlAFMAYwBhAGwAZQBfAFQAbwBvAGwAQgBhAHIBAAABdP////8AAAAAAAAAAAAAACIARABlAGIAdQBnAGcAaQBuAGcAIABUAG8AbwBsAGIAYQByAQAAA8z/////AAAAAAAAAAAAAAAiAGQAcgB2AFIAZQBjAFYAaQBlAHcAVABvAG8AbABCAGEAcgEAAAWD/////wAAAAAAAAAA" visible="1" undocked="0" dock_location="right"/>
+  <window geometry="AdnQywADAAAAAAAAAAAAAAAAAQMAAAHoAAAAAAAAAAAAAAEDAAAB6AAAAAAAAAAABgAAAAAAAAAAAAAAAQMAAAHo" type="testbench" windowstate="" visible="0" undocked="0" dock_location="left"/>
+  <window geometry="AdnQywADAAAAAABIAAAASAAABHsAAAKvAAAASAAAAEgAAAR7AAACrwAAAAAAAAAABgAAAABIAAAASAAABHsAAAKv" type="wave" windowstate="" visible="1" undocked="1"/>
+  <window geometry="AdnQywADAAAAAAAAAAAAAAAABRcAAAI+AAAAAAAAAAAAAAUXAAACPgAAAAAAAAAABgAAAAAAAAAAAAAABRcAAAI+" type="source" windowstate="" path="/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_3/testbench/top.sv" firstVisibleLine="29" visible="1" undocked="0" dock_location="center"/>
+ </window_config>
+ <wave_file_mgr>
+  <waveFile fileName="/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_3/sim/qwave.db" waveType="0" tagName="sim"/>
+ </wave_file_mgr>
+ <gui>
+  <main_window visible="1">
+   <srcbrowser instancename="top" filepath="/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_3/testbench/top.sv" primary="true"/>
+   <sourcetclcommands>
+    <tcl command="src activate source"/>
+    <tcl command="src top 30"/>
+   </sourcetclcommands>
+   <edge_gui cur_selection="AnyEdge"/>
+  </main_window>
+  <watchTower_cur_setting customDisplayTimeUnitListStr="" curDisplayTimeUnit="-11" curActiveWaveFile="sim" curRadix="2" curDisplayTimeUnitStr="10ps">
+   <curTime lowtime="0" hightime="0"/>
+  </watchTower_cur_setting>
+  <files/>
+  <structure selection="top"/>
+  <transcript/>
+  <wave name="Wave0">
+   <timeunit value="13"/>
+   <frequnit value="2"/>
+   <showdiff value="0"/>
+  </wave>
+ </gui>
+ <wave_mgr sync_time_range="0">
+  <waveWindow showMarkers="1" displayTimeUnitStr="10ps" value_tooltip="0" snapToEdge="1" showSecCursor="0" displayScopeName="1" displayLeadingZeros="0" waveWidth="760" displayGrid="0" nameWidth="188" trackViewToTime="1" justifySignalPath="Right" alignBaseName="0" swapRepresentationOfX="0" displayRadixWithValue="1" displayFileTag="1" displayGlobalView="1" signalHeight="18" wintype="4" valueWidth="83" secNudge="1" primNudge="1" displayTimeUnit="-11">
+   <window name="Wave0">
+    <timeunit value="13"/>
+    <frequnit value="2"/>
+    <showdiff value="0"/>
+   </window>
+   <viewPort>
+    <beginTime lowtime="0" hightime="0"/>
+    <endTime lowtime="1" hightime="0"/>
+    <beginViewTime lowtime="0" hightime="0"/>
+    <endViewTime lowtime="1" hightime="0"/>
+    <beginLastViewTime lowtime="0" hightime="0"/>
+    <endLastViewTime lowtime="1" hightime="0"/>
+   </viewPort>
+   <primCursor lowtime="0" hightime="0"/>
+   <wavetclcommands>
+    <tcl command="wave update off"/>
+    <tcl command="wave clearselection"/>
+    <tcl commandblock="custom radix definitions"></tcl>
+    <tcl command="wave update off"/>
+    <tcl command="wave zoom range 0 1"/>
+    <tcl command="wave group {WB Signals} -backgroundcolor #004466"/>
+    <tcl command="wave add -group {WB Signals} top.DUT.clk_i -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {WB Signals} top.DUT.rst_i -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {WB Signals} top.DUT.cyc_i -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {WB Signals} top.DUT.stb_i -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {WB Signals} top.DUT.ack_o -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {WB Signals} top.DUT.adr_i -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {WB Signals} top.DUT.we_i -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {WB Signals} top.DUT.dat_i -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {WB Signals} top.DUT.dat_o -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {WB Signals} top.DUT.irq -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave insertion [expr [wave index insertpoint] + 1]"/>
+    <tcl command="wave group {I2C Signals} -backgroundcolor #006666"/>
+    <tcl command="wave add -group {I2C Signals} top.DUT.scl_i -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {I2C Signals} top.DUT.sda_i -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {I2C Signals} top.DUT.scl_o -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave add -group {I2C Signals} top.DUT.sda_o -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave insertion [expr [wave index insertpoint] + 1]"/>
+    <tcl command="wave group {I2C bus #5} -backgroundcolor #226600 -select"/>
+    <tcl command="wave add -group {I2C bus #5} {top.scl[0:0]} -tag sim -radix hexadecimal -enumsymbolic  -select"/>
+    <tcl command="wave add -group {I2C bus #5} {top.sda[0:0]} -tag sim -radix hexadecimal -enumsymbolic"/>
+    <tcl command="wave insertion [expr [wave index insertpoint] + 1]"/>
+    <tcl command="wave update on"/>
+    <tcl command="wave top 0"/>
+    <tcl command="wave cursor add -name {Cursor 1} -time 0 -color Gold -restore -primary"/>
+    <tcl command="wave cursor add -name {Cursor 2} -time 0 -color Gold -restore -secondary"/>
+    <tcl command=""/>
+   </wavetclcommands>
+  </waveWindow>
+ </wave_mgr>
+ <mem_mgr/>
+ <windows/>
+ <dut selection="top"/>
+</session>

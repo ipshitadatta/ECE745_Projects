@@ -1,0 +1,327 @@
+# VISUALIZERROOT = '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/linux_x86_64/VisualizerRls'
+# USER = 'idatta2'
+# Siemens software version 2025.1_1 (Build on Feb 13 2025)
+# Unpublished work. Copyright 2026 Siemens
+
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -do {set IterationLimit 140000; set NoQuitOnFinish 1; coverage attribute -name TESTNAME -value test_top; coverage save -onexit test_top.ucdb; do wave.do} -statslog qrun.out/stats_log qrun_opt -appendlog -l run.log
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+livesim+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -statslog qrun.out/stats_log qrun_opt -appendlog 
+# Start time: 17:08:08 on Mar 04,2026
+# Loading Siemens Visualizer shared object '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/bin/../linux_x86_64/VisualizerRls/bin/libqvisualizer.so'
+
+# Initiating qwavedb class logging
+
+
+# Done initiating qwavedb class logging
+# //  Questa Sim-64
+# //  Version 2025.1_1 linux_x86_64 Feb 13 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.wb_if(fast)
+# Loading work.i2c_if(fast)
+# Loading work.ncsu_pkg(fast)
+# Loading work.i2c_pkg(fast)
+# Loading work.wb_pkg(fast)
+# Loading work.i2cmb_env_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.i2c_if_sv_unit(fast)
+# Loading work.i2c_if(fast__2)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+
+# 17:08:11: Loading design data...
+# 17:08:11: Loaded  design units
+# 17:08:11: Loaded  design hierarchy
+# Warning: The wave file cannot be loaded because either the simulation has not yet logged any data, or qwavedb logging has not been enabled.
+# set IterationLimit 140000
+# 140000
+# set NoQuitOnFinish 1
+# 1
+# coverage attribute -name TESTNAME -value test_top
+
+# coverage save -onexit test_top.ucdb
+
+# do wave.do
+# 17:08:19: Loading waveform header...
+# 17:08:19: Loaded  waveform header
+# Static tasks and functions will be logged.
+# 	Arrays of 1 unpacked dimension inside classes will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb class logging
+# 
+# 	Loading class filter file '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/bin/../linux_x86_64/VisualizerRls/bin/../config/uvmclassfilter.txt'
+# 
+# qwavedb_dumpvars: Done initiating qwavedb class logging
+# 	Arrays of 1 unpacked dimension will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb waveform capturing
+# 
+# 	 Class Filter File used = /mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/bin/../linux_x86_64/VisualizerRls/bin/../config/uvmclassfilter.txt
+# Info: Enabling parallel (multi-threaded) wave dumping.
+# 
+# qwavedb_dumpvars: Done initiating qwavedb waveform capturing
+# 
+
+run -all
+# ----------------------------------------------------------------
+# 
+# //  NCSU Package 
+# 
+# //  Version 1.0a
+# 
+# ----------------------------------------------------------------
+# 
+# 
+# 
+# 
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test called
+# 
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment called
+# 
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment.wb_agent called
+# 
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment.i2c_agent called
+# 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x00   actual=0x00 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x01   actual=0x01 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x02   actual=0x02 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x03   actual=0x03 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x04   actual=0x04 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x05   actual=0x05 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x06   actual=0x06 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x07   actual=0x07 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x08   actual=0x08 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x09   actual=0x09 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x0a   actual=0x0a 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x0b   actual=0x0b 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x0c   actual=0x0c 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x0d   actual=0x0d 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x0e   actual=0x0e 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x0f   actual=0x0f 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x10   actual=0x10 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x11   actual=0x11 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x12   actual=0x12 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x13   actual=0x13 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x14   actual=0x14 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x15   actual=0x15 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x16   actual=0x16 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x17   actual=0x17 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x18   actual=0x18 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x19   actual=0x19 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x1a   actual=0x1a 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x1b   actual=0x1b 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x1c   actual=0x1c 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x1d   actual=0x1d 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x1e   actual=0x1e 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x1f   actual=0x1f 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x64   actual=0x64 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x65   actual=0x65 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x66   actual=0x66 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x67   actual=0x67 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x68   actual=0x68 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x69   actual=0x69 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x6a   actual=0x6a 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x6b   actual=0x6b 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x6c   actual=0x6c 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x6d   actual=0x6d 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x6e   actual=0x6e 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x6f   actual=0x6f 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x70   actual=0x70 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x71   actual=0x71 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x72   actual=0x72 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x73   actual=0x73 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x74   actual=0x74 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x75   actual=0x75 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x76   actual=0x76 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x77   actual=0x77 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x78   actual=0x78 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x79   actual=0x79 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x7a   actual=0x7a 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x7b   actual=0x7b 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x7c   actual=0x7c 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x7d   actual=0x7d 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x7e   actual=0x7e 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x7f   actual=0x7f 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x80   actual=0x80 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x81   actual=0x81 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x82   actual=0x82 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x83   actual=0x83 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x40   actual=0x40 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x3f   actual=0x3f 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x41   actual=0x41 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x3e   actual=0x3e 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x42   actual=0x42 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x3d   actual=0x3d 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x43   actual=0x43 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x3c   actual=0x3c 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x44   actual=0x44 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x3b   actual=0x3b 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x45   actual=0x45 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x3a   actual=0x3a 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x46   actual=0x46 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x39   actual=0x39 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x47   actual=0x47 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x38   actual=0x38 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x48   actual=0x48 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x37   actual=0x37 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x49   actual=0x49 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x36   actual=0x36 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x4a   actual=0x4a 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x35   actual=0x35 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x4b   actual=0x4b 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x34   actual=0x34 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x4c   actual=0x4c 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x33   actual=0x33 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x4d   actual=0x4d 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x32   actual=0x32 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x4e   actual=0x4e 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x31   actual=0x31 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x4f   actual=0x4f 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x30   actual=0x30 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x50   actual=0x50 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x2f   actual=0x2f 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x51   actual=0x51 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x2e   actual=0x2e 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x52   actual=0x52 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x2d   actual=0x2d 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x53   actual=0x53 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x2c   actual=0x2c 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x54   actual=0x54 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x2b   actual=0x2b 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x55   actual=0x55 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x2a   actual=0x2a 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x56   actual=0x56 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x29   actual=0x29 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x57   actual=0x57 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x28   actual=0x28 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x58   actual=0x58 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x27   actual=0x27 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x59   actual=0x59 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x26   actual=0x26 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x5a   actual=0x5a 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x25   actual=0x25 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x5b   actual=0x5b 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x24   actual=0x24 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x5c   actual=0x5c 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x23   actual=0x23 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x5d   actual=0x5d 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x22   actual=0x22 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x5e   actual=0x5e 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x21   actual=0x21 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x5f   actual=0x5f 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x20   actual=0x20 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x60   actual=0x60 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x1f   actual=0x1f 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x61   actual=0x61 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x1e   actual=0x1e 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x62   actual=0x62 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x1d   actual=0x1d 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x63   actual=0x63 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x1c   actual=0x1c 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x64   actual=0x64 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x1b   actual=0x1b 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x65   actual=0x65 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x1a   actual=0x1a 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x66   actual=0x66 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x19   actual=0x19 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x67   actual=0x67 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x18   actual=0x18 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x68   actual=0x68 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x17   actual=0x17 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x69   actual=0x69 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x16   actual=0x16 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x6a   actual=0x6a 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x15   actual=0x15 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x6b   actual=0x6b 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x14   actual=0x14 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x6c   actual=0x6c 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x13   actual=0x13 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x6d   actual=0x6d 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x12   actual=0x12 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x6e   actual=0x6e 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x11   actual=0x11 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x6f   actual=0x6f 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x10   actual=0x10 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x70   actual=0x70 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x0f   actual=0x0f 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x71   actual=0x71 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x0e   actual=0x0e 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x72   actual=0x72 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x0d   actual=0x0d 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x73   actual=0x73 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x0c   actual=0x0c 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x74   actual=0x74 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x0b   actual=0x0b 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x75   actual=0x75 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x0a   actual=0x0a 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x76   actual=0x76 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x09   actual=0x09 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x77   actual=0x77 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x08   actual=0x08 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x78   actual=0x78 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x07   actual=0x07 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x79   actual=0x79 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x06   actual=0x06 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x7a   actual=0x7a 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x05   actual=0x05 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x7b   actual=0x7b 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x04   actual=0x04 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x7c   actual=0x7c 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x03   actual=0x03 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x7d   actual=0x7d 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x02   actual=0x02 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x7e   actual=0x7e 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x01   actual=0x01 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x7f   actual=0x7f 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x00   actual=0x00 
+# i2cmb_generator: all transfers complete
+# 
+# SCOREBOARD SUMMARY : PASS=192  FAIL=0
+# ** Note: $finish    : ../testbench/top.sv(136)
+#    Time: 38137245 ns  Iteration: 1  Instance: .top
+# Stopped at ../testbench/top.sv line 136
+# Break in Module top at ../testbench/top.sv line 136
+# Window layout 'Default' saved in file: /mnt/ncsudrive/i/idatta2/.visualizer/layout.xml
+# Saving coverage database on exit...
+# Disable bg thread...
+# qwavedb_dumpvars : Simulation ending at [0 3813724500] 0
+# ========= Visualizer Dump Summary report =========
+# 	 #Design Ids       = 130
+# 	 #Assertion Ids    = 3
+# 	 #Class Ids        = 349 (Recycled = 0)
+# 	 #Message Ids      = 4
+# 	 #Total Ids        = 492
+# 	 #Swaps            = 10
+# 	  Id Memory        = 51.17 KB
+# 	  Swap Memory      = 100.00 MB
+# ========= End of Visualizer Dump Summary report =========
+# End time: 17:18:35 on Mar 04,2026, Elapsed time: 0:10:27
+# Errors: 0, Warnings: 0
+# Start  : Wed 04 Mar 2026 05:07:53 PM EST
+# End    : Wed 04 Mar 2026 05:18:35 PM EST
+# VMSize : 7078404 kB
+# VMPeak : 7165812 kB
+# MaxRSS : 269600 kB
+End time: 17:18:36 on Mar 04,2026, Elapsed time: 0:11:15
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:   0, Warnings:   4
+    vcom: Errors:   0, Warnings:   0
+    vopt: Errors:   0, Warnings:   2
+    vsim: Errors:   0, Warnings:   0
+  Totals: Errors:   0, Warnings:   6

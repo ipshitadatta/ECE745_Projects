@@ -1,0 +1,153 @@
+# ** Note: (vsim-220) '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/modelsim.ini' is used as the ini file.
+# vsim -64 -c -coverage -onfinish stop -classdebug -permit_unmatched_virtual_intf -sv_seed 400 "+TEST_TYPE=directed_data128" optimized_debug_top_tb -do "set IterationLimit 140000;          coverage attribute -name TESTNAME -value test_directed_data128;          coverage save -onexit test_directed_data128.ucdb;          run -all; quit -f" -l test_directed_data128.log 
+# Start time: 15:43:07 on Apr 19,2026
+# //  Questa Sim-64
+# //  Version 2026.1 linux_x86_64 Jan 25 2026
+# //
+# // Unpublished work. Copyright 2026 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.wb_if(fast)
+# Loading work.i2c_if(fast)
+# Loading work.ncsu_pkg(fast)
+# Loading work.i2c_pkg(fast)
+# Loading work.wb_pkg(fast)
+# Loading work.i2cmb_env_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.wb_if(fast__2)
+# Loading work.i2c_if_sv_unit(fast)
+# Loading work.i2c_if(fast__2)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.wishbone(rtl)#1
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.regblock(rtl)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+# Loading work.mbyte(rtl)#1
+# Loading work.mbit(rtl)#1
+# Loading work.conditioner_mux(str)#1
+# Loading work.conditioner(str)#1
+# Loading work.filter(rtl)#1
+# Loading work.bus_state(rtl)#1
+# set IterationLimit 140000
+# 140000
+#           coverage attribute -name TESTNAME -value test_directed_data128
+#           coverage save -onexit test_directed_data128.ucdb
+#           run -all
+# ----------------------------------------------------------------
+# //  NCSU Package 
+# //  Version 1.0a
+# ----------------------------------------------------------------
+# 
+# 
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment.wb_agent called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment.i2c_agent called
+# i2cmb_generator: TEST_TYPE = directed_data128
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x80   actual=0x80 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x84   actual=0x84 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x88   actual=0x88 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x8c   actual=0x8c 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x90   actual=0x90 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x94   actual=0x94 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x98   actual=0x98 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x9c   actual=0x9c 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xa0   actual=0xa0 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xa4   actual=0xa4 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xa8   actual=0xa8 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xac   actual=0xac 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xb0   actual=0xb0 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xb4   actual=0xb4 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xb8   actual=0xb8 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xbc   actual=0xbc 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xc0   actual=0xc0 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xc4   actual=0xc4 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xc8   actual=0xc8 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xcc   actual=0xcc 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xd0   actual=0xd0 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xd4   actual=0xd4 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xd8   actual=0xd8 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xdc   actual=0xdc 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xe0   actual=0xe0 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xe4   actual=0xe4 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xe8   actual=0xe8 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xec   actual=0xec 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xf0   actual=0xf0 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xf4   actual=0xf4 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xf8   actual=0xf8 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0xfc   actual=0xfc 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x80   actual=0x80 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x84   actual=0x84 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x88   actual=0x88 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x8c   actual=0x8c 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x90   actual=0x90 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x94   actual=0x94 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x98   actual=0x98 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0x9c   actual=0x9c 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xa0   actual=0xa0 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xa4   actual=0xa4 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xa8   actual=0xa8 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xac   actual=0xac 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xb0   actual=0xb0 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xb4   actual=0xb4 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xb8   actual=0xb8 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xbc   actual=0xbc 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xc0   actual=0xc0 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xc4   actual=0xc4 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xc8   actual=0xc8 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xcc   actual=0xcc 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xd0   actual=0xd0 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xd4   actual=0xd4 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xd8   actual=0xd8 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xdc   actual=0xdc 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xe0   actual=0xe0 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xe4   actual=0xe4 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xe8   actual=0xe8 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xec   actual=0xec 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xf0   actual=0xf0 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xf4   actual=0xf4 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xf8   actual=0xf8 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xfc   actual=0xfc 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0xc0   actual=0xc0 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0xc1   actual=0xc1 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0xc2   actual=0xc2 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0xc3   actual=0xc3 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0xc4   actual=0xc4 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0xc5   actual=0xc5 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0xc6   actual=0xc6 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0xc7   actual=0xc7 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xc8   actual=0xc8 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xc9   actual=0xc9 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xca   actual=0xca 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xcb   actual=0xcb 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xcc   actual=0xcc 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xcd   actual=0xcd 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xce   actual=0xce 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xcf   actual=0xcf 
+# i2cmb_generator: directed_data128 complete
+# SCOREBOARD SUMMARY : PASS=80  FAIL=0
+# ** Note: $finish    : ../testbench/top.sv(116)
+#    Time: 15887885 ns  Iteration: 1  Instance: /top
+# Break in NamedBeginStat test_flow at ../testbench/top.sv line 116
+# Stopped at ../testbench/top.sv line 116
+#  quit -f
+# 
+# Coverage saving has been started
+# Coverage database has been saved successfully.
+# End time: 15:43:10 on Apr 19,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 0

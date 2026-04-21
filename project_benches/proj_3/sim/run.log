@@ -1,0 +1,114 @@
+# VISUALIZERROOT = '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/linux_x86_64/VisualizerRls'
+# USER = 'idatta2'
+# Siemens software version 2026.1 (Build on Jan 25 2026)
+# Unpublished work. Copyright 2026 Siemens
+
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -do {set IterationLimit 140000; set NoQuitOnFinish 1; coverage attribute -name TESTNAME -value test_top; coverage save -onexit test_top.ucdb; do wave.do} -statslog qrun.out/stats_logxQNFdv qrun_opt -appendlog -l run.log
+# Warning: The default value for the path separator will change from '.' to '/' in a future release and will be based on the value of PathSeparator in the ini file.
+# The -pathsep=. or -pathsep=/ command line option may be used to override the default and avoid any behavior change.
+# ** Note: (vsim-220) '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/modelsim.ini' is used as the ini file.
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+livesim+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -statslog qrun.out/stats_logxQNFdv qrun_opt -appendlog 
+# Start time: 11:31:52 on Apr 05,2026
+# Loading Siemens Visualizer shared object '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/linux_x86_64/VisualizerRls/bin/libqvisualizer.so'
+
+# Initiating qwavedb class logging
+
+
+# Done initiating qwavedb class logging
+# //  Questa Sim-64
+# //  Version 2026.1 linux_x86_64 Jan 25 2026
+# //
+# // Unpublished work. Copyright 2026 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.wb_if(fast)
+# Loading work.i2c_if(fast)
+# Loading work.ncsu_pkg(fast)
+# Loading work.i2c_pkg(fast)
+# Loading work.wb_pkg(fast)
+# Loading work.i2cmb_env_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.i2c_if_sv_unit(fast)
+# Loading work.i2c_if(fast__2)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+
+# 11:31:54: Loading design data...
+# 11:31:55: Loaded  design units
+# 11:31:55: Loaded  design hierarchy
+# set IterationLimit 140000
+# 140000
+# set NoQuitOnFinish 1
+# 1
+# coverage attribute -name TESTNAME -value test_top
+
+# coverage save -onexit test_top.ucdb
+
+# do wave.do
+# 11:32:06: Loading waveform header...
+# 11:32:06: Loaded  waveform header
+# Static tasks and functions will be logged.
+# 	Arrays of 1 unpacked dimension inside classes will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb class logging
+# 
+# 	Loading class filter file '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/linux_x86_64/VisualizerRls/bin/../config/uvmclassfilter.txt'
+# 
+# qwavedb_dumpvars: Done initiating qwavedb class logging
+# 	Arrays of 1 unpacked dimension will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb waveform capturing
+# 
+# 	 Class Filter File used = /mnt/apps/public/COE/mg_apps/questa2026.1/questasim/linux_x86_64/VisualizerRls/bin/../config/uvmclassfilter.txt
+# Info: Enabling parallel (multi-threaded) wave dumping.
+# 
+# qwavedb_dumpvars: Done initiating qwavedb waveform capturing
+# 
+
+# Window layout 'Default' saved in file: /mnt/ncsudrive/i/idatta2/.visualizer/layout.xml
+
+# Coverage saving has been started
+# Coverage database has been saved successfully.
+# Disable bg thread...
+# qwavedb_dumpvars : Simulation ending at [0 0] 0
+# 
+# 
+# ========= Visualizer Dump Summary report =========
+# 	 #Design Ids       = 130
+# 	 #1Bit Ids         = 74
+# 	 #Assertion Ids    = 3
+# 	 #Class Ids        = 392 (Recycled = 0)
+# 	 #Total Ids        = 528
+# 	 #Swaps            = 3
+# 	  Id Memory        = 54.91 KB
+# 	  Swap Memory      = 100.00 MB
+# ========= End of Visualizer Dump Summary report =========
+# End time: 11:33:47 on Apr 05,2026, Elapsed time: 0:01:55
+# Errors: 0, Warnings: 0
+# Start  : Sun 05 Apr 2026 11:31:39 AM EDT
+# End    : Sun 05 Apr 2026 11:33:47 AM EDT
+# VMSize : 7029936 kB
+# VMPeak : 7115316 kB
+# MaxRSS : 291064 kB
+End time: 11:33:48 on Apr 05,2026, Elapsed time: 0:02:28
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:   0, Warnings:   4
+    vcom: Errors:   0, Warnings:   0
+    vopt: Errors:   0, Warnings:   2
+    vsim: Errors:   0, Warnings:   0
+  Totals: Errors:   0, Warnings:   6

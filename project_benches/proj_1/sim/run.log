@@ -1,0 +1,297 @@
+# VISUALIZERROOT = '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/linux_x86_64/VisualizerRls'
+# USER = 'idatta2'
+# Siemens software version 2025.1_1 (Build on Feb 13 2025)
+# Unpublished work. Copyright 2026 Siemens
+
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -do {set IterationLimit 140000; set NoQuitOnFinish 1; coverage attribute -name TESTNAME -value test_top; coverage save -onexit test_top.ucdb; do wave.do} -statslog qrun.out/stats_log qrun_opt -appendlog -l run.log
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+livesim+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -statslog qrun.out/stats_log qrun_opt -appendlog 
+# Start time: 11:40:11 on Feb 27,2026
+# Loading Siemens Visualizer shared object '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/bin/../linux_x86_64/VisualizerRls/bin/libqvisualizer.so'
+
+# Initiating qwavedb class logging
+
+
+# Done initiating qwavedb class logging
+# //  Questa Sim-64
+# //  Version 2025.1_1 linux_x86_64 Feb 13 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.i2c_pkg(fast)
+# Loading work.i2c_if_sv_unit(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+# Loading work.conditioner(str)#1
+
+# 11:40:18: Loading design data...
+# 11:40:18: Loaded  design units
+# 11:40:18: Loaded  design hierarchy
+# Warning: The wave file cannot be loaded because either the simulation has not yet logged any data, or qwavedb logging has not been enabled.
+# set IterationLimit 140000
+# 140000
+# set NoQuitOnFinish 1
+# 1
+# coverage attribute -name TESTNAME -value test_top
+
+# coverage save -onexit test_top.ucdb
+
+# do wave.do
+# 11:40:24: Loading waveform header...
+# 11:40:24: Loaded  waveform header
+# Static tasks and functions will be logged.
+# 	Arrays of 1 unpacked dimension inside classes will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb class logging
+# 
+# 	Loading class filter file '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/bin/../linux_x86_64/VisualizerRls/bin/../config/uvmclassfilter.txt'
+# 
+# qwavedb_dumpvars: Done initiating qwavedb class logging
+# 	Arrays of 1 unpacked dimension will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb waveform capturing
+# 
+# Info: Enabling parallel (multi-threaded) wave dumping.
+# 
+# qwavedb_dumpvars: Done initiating qwavedb waveform capturing
+# 
+
+run -all
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x00 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x01 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x02 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x03 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x04 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x05 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x06 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x07 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x08 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x09 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x0a 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x0b 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x0c 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x0d 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x0e 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x0f 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x10 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x11 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x12 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x13 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x14 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x15 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x16 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x17 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x18 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x19 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x1a 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x1b 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x1c 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x1d 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x1e 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x1f 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x64 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x65 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x66 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x67 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x68 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x69 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x6a 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x6b 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x6c 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x6d 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x6e 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x6f 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x70 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x71 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x72 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x73 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x74 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x75 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x76 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x77 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x78 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x79 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x7a 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x7b 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x7c 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x7d 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x7e 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x7f 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x80 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x81 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x82 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x83 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x40 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x3f 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x41 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x3e 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x42 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x3d 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x43 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x3c 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x44 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x3b 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x45 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x3a 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x46 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x39 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x47 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x38 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x48 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x37 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x49 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x36 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x4a 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x35 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x4b 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x34 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x4c 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x33 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x4d 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x32 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x4e 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x31 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x4f 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x30 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x50 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x2f 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x51 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x2e 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x52 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x2d 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x53 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x2c 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x54 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x2b 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x55 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x2a 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x56 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x29 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x57 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x28 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x58 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x27 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x59 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x26 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x5a 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x25 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x5b 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x24 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x5c 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x23 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x5d 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x22 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x5e 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x21 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x5f 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x20 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x60 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x1f 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x61 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x1e 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x62 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x1d 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x63 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x1c 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x64 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x1b 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x65 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x1a 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x66 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x19 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x67 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x18 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x68 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x17 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x69 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x16 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x6a 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x15 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x6b 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x14 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x6c 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x13 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x6d 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x12 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x6e 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x11 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x6f 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x10 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x70 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x0f 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x71 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x0e 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x72 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x0d 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x73 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x0c 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x74 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x0b 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x75 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x0a 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x76 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x09 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x77 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x08 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x78 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x07 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x79 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x06 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x7a 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x05 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x7b 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x04 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x7c 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x03 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x7d 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x02 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x7e 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x01 
+# I2C_BUS WRITE Transfer: addr=0x22  data=0x7f 
+# I2C_BUS READ  Transfer: addr=0x22  data=0x00 
+# All transfers complete.
+# 
+# ** Note: $finish    : ../testbench/top.sv(248)
+#    Time: 38137345 ns  Iteration: 0  Instance: .top
+# Stopped at ../testbench/top.sv line 248
+# Break in Module top at ../testbench/top.sv line 248
+# Window layout 'Default' saved in file: /mnt/ncsudrive/i/idatta2/.visualizer/layout.xml
+# Saving coverage database on exit...
+# Disable bg thread...
+# qwavedb_dumpvars : Simulation ending at [0 3813734500] 0
+# ========= Visualizer Dump Summary report =========
+# 	 #Design Ids       = 357
+# 	 #Assertion Ids    = 3
+# 	 #Message Ids      = 4
+# 	 #Total Ids        = 370
+# 	 #Swaps            = 9
+# 	  Id Memory        = 38.48 KB
+# 	  Swap Memory      = 100.00 MB
+# ========= End of Visualizer Dump Summary report =========
+# End time: 11:42:04 on Feb 27,2026, Elapsed time: 0:01:53
+# Errors: 0, Warnings: 0
+# Start  : Fri 27 Feb 2026 11:39:42 AM EST
+# End    : Fri 27 Feb 2026 11:42:04 AM EST
+# VMSize : 7080552 kB
+# VMPeak : 7167572 kB
+# MaxRSS : 269676 kB
+End time: 11:42:05 on Feb 27,2026, Elapsed time: 0:02:38
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vsim: Errors:   0, Warnings:   0
+  Totals: Errors:   0, Warnings:   0

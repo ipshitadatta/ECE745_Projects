@@ -1,0 +1,881 @@
+m255
+K4
+z2
+Z0 !s99 mlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11e MIXED_VERSIONS
+!s11f vlog 2026.1 2026.01, Jan 25 2026
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim
+Ebus_state
+Z2 w1776561126
+Z3 DPx3 std 6 textio 0 22 <UlP6K1@RDQa_MJ[:UEnP2
+Z4 DPx4 ieee 14 std_logic_1164 0 22 TDbGXLH=YSoj9JRY2gkNY0
+!i122 276
+R1
+Z5 8../rtl/bus_state.vhd
+Z6 F../rtl/bus_state.vhd
+l0
+Z7 L45 1
+VD9g2X=[BXW4l52__W_BiR2
+!s100 1BdW;KTYij_1FGW?YWQ9<2
+Z8 OL;C;2026.1;84
+32
+Z9 !s110 1776627748
+!i10b 1
+Z10 !s108 1776627748.000000
+Z11 !s90 -cover|f|../rtl/bus_state.vhd|
+Z12 !s107 ../rtl/bus_state.vhd|
+!i113 0
+Z13 !s102 -cover f
+Z14 o-cover f
+Z15 tExplicit 1 CvgOpt 0
+Artl
+R3
+R4
+DEx4 work 9 bus_state 0 22 D9g2X=[BXW4l52__W_BiR2
+!i122 276
+l100
+L71 95
+VR;OWjohk`U@QzUJb@GZ:R3
+!s100 `CRD3501RPe8mXBK0So_m2
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R15
+Econditioner
+R2
+R3
+R4
+!i122 278
+R1
+Z16 8../rtl/conditioner.vhd
+Z17 F../rtl/conditioner.vhd
+l0
+R7
+VOdS:@FPRH3c:YP8kd4`E>3
+!s100 6AnmMGf6PC_fab;T8bVVW0
+R8
+32
+Z18 !s110 1776627749
+!i10b 1
+Z19 !s108 1776627749.000000
+Z20 !s90 -cover|f|../rtl/conditioner.vhd|
+Z21 !s107 ../rtl/conditioner.vhd|
+!i113 0
+R13
+R14
+R15
+Astr
+R3
+R4
+DEx4 work 11 conditioner 0 22 OdS:@FPRH3c:YP8kd4`E>3
+!i122 278
+l138
+L83 137
+V5B<V3nl?^aD9IU;RFWYX52
+!s100 2QPK8d@URn]5agjBWP>ET1
+R8
+32
+R18
+!i10b 1
+R19
+R20
+R21
+!i113 0
+R13
+R14
+R15
+Econditioner_mux
+R2
+R3
+R4
+!i122 279
+R1
+Z22 8../rtl/conditioner_mux.vhd
+Z23 F../rtl/conditioner_mux.vhd
+l0
+R7
+V<Lak=TXH]jm<`BN[[]5dh1
+!s100 HYf84W2ZCT@eU:JV^Lo>31
+R8
+32
+Z24 !s110 1776627750
+!i10b 1
+R19
+Z25 !s90 -cover|f|../rtl/conditioner_mux.vhd|
+Z26 !s107 ../rtl/conditioner_mux.vhd|
+!i113 0
+R13
+R14
+R15
+Astr
+R3
+R4
+DEx4 work 15 conditioner_mux 0 22 <Lak=TXH]jm<`BN[[]5dh1
+!i122 279
+l141
+L101 111
+VjiBfe51b=[<SVT`k>;:H^0
+!s100 J^ZG^4QmReP@66FL4L:HU3
+R8
+32
+R24
+!i10b 1
+R19
+R25
+R26
+!i113 0
+R13
+R14
+R15
+Efilter
+R2
+R3
+R4
+!i122 277
+R1
+Z27 8../rtl/filter.vhd
+Z28 F../rtl/filter.vhd
+l0
+R7
+VBW7mZiP^[hSU5?><_6<Tb2
+!s100 nB5h`=eMM0n@[`>`F_VXO3
+R8
+32
+R18
+!i10b 1
+R10
+Z29 !s90 -cover|f|../rtl/filter.vhd|
+Z30 !s107 ../rtl/filter.vhd|
+!i113 0
+R13
+R14
+R15
+Artl
+R3
+R4
+DEx4 work 6 filter 0 22 BW7mZiP^[hSU5?><_6<Tb2
+!i122 277
+l70
+L65 43
+V:5Q@c8FjYN;P62B?RfA]]3
+!s100 GeWQ9Z>U9CRCV2l=ah3mE1
+R8
+32
+R18
+!i10b 1
+R10
+R29
+R30
+!i113 0
+R13
+R14
+R15
+Yi2c_if
+Z31 2/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv
+Z32 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z33 DXx4 work 8 ncsu_pkg 0 22 QSZ2hk0eD;^TJ[DoMeRHQ2
+Z34 DXx4 work 7 i2c_pkg 0 22 ^F6R>Im_@h2_0Ye=Qb`SF3
+DXx4 work 14 i2c_if_sv_unit 0 22 RAV30cFddYdaSC2X5@0T[3
+Z35 !s110 1776627746
+Z36 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+!i10b 1
+!s100 HN:<gjiakId8HkSk[6`i<1
+I:oz5^5oZ>eAWRYRVeiidC2
+!s105 i2c_if_sv_unit
+S1
+R1
+Z37 w1776627721
+Z38 8/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv
+Z39 F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv
+!i122 270
+L0 5 0
+Z40 OL;L;2026.1;84
+31
+Z41 !s108 1776627746.000000
+Z42 !s107 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv|
+Z43 !s90 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_if.sv|
+!i113 0
+Z44 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z45 tCvgOpt 0
+Xi2c_if_sv_unit
+R31
+R32
+R33
+R34
+R35
+VRAV30cFddYdaSC2X5@0T[3
+r1
+!s85 0
+!i10b 1
+!s100 iWI=Ma9k6<4VZ60jXY8k:1
+IRAV30cFddYdaSC2X5@0T[3
+!i103 1
+S1
+R1
+R37
+R38
+R39
+!i122 270
+Z46 L0 3 0
+R40
+31
+R41
+R42
+R43
+!i113 0
+R44
+R45
+Xi2c_pkg
+!i114 1
+2/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/i2c_pkg.sv
+Z47 !s115 i2c_if
+R32
+R33
+R35
+!i10b 1
+!s100 b_[SebQ_hVa<cC=oGV``i3
+I^F6R>Im_@h2_0Ye=Qb`SF3
+S1
+R1
+w1774812107
+8/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/i2c_pkg.sv
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/i2c_pkg.sv
+Z48 F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/ncsu_macros.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_transaction.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_configuration.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_coverage.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_driver.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_monitor.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_agent.svh
+!i122 269
+Z49 L0 1 0
+V^F6R>Im_@h2_0Ye=Qb`SF3
+R40
+r1
+!s85 0
+31
+Z50 !s108 1776627745.000000
+!s107 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_agent.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_monitor.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_driver.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_coverage.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_configuration.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/src/i2c_transaction.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/ncsu_macros.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/i2c_pkg.sv|
+!s90 -sv|+incdir+/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/i2c_pkg/i2c_pkg.sv|
+!i113 0
+Z51 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z52 !s92 -sv +incdir+/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R45
+Xi2cmb_env_pkg
+!i114 1
+2/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/i2cmb_env_pkg.sv
+R47
+Z53 !s115 wb_if
+R32
+R33
+Z54 DXx4 work 6 wb_pkg 0 22 3KHZ[Waa60E:Sh4`6fE381
+R34
+R35
+!i10b 1
+!s100 9mAZTn=amzU31WZ;`23TL3
+Ibo;GI0B?D>LA7IO<084m=0
+S1
+R1
+w1776615852
+8/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/i2cmb_env_pkg.sv
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/i2cmb_env_pkg.sv
+R48
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_env_configuration.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_scoreboard.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_predictor.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_coverage.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_generator.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_environment.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_test.svh
+!i122 271
+R49
+Vbo;GI0B?D>LA7IO<084m=0
+R40
+r1
+!s85 0
+31
+R41
+!s107 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_test.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_environment.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_generator.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_coverage.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_predictor.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_scoreboard.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_env_configuration.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/ncsu_macros.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/i2cmb_env_pkg.sv|
+!s90 -sv|+incdir+/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg|+incdir+/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/environment_packages/i2cmb_env_pkg/i2cmb_env_pkg.sv|
+!i113 0
+R51
+!s92 -sv +incdir+/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg +incdir+/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R45
+Piicmb_int_pkg
+R3
+R4
+!i122 272
+R2
+R1
+Z55 8../rtl/iicmb_int_pkg.vhd
+Z56 F../rtl/iicmb_int_pkg.vhd
+l0
+L45 54
+V^oKh_^4^9HaOaknU@o?Wo0
+!s100 X86;@EG7MeP_XnfSLh];b1
+R8
+32
+Z57 !s110 1776627747
+!i10b 1
+Z58 !s108 1776627747.000000
+Z59 !s90 -cover|f|../rtl/iicmb_int_pkg.vhd|
+Z60 !s107 ../rtl/iicmb_int_pkg.vhd|
+!i113 0
+R13
+R14
+R15
+Bbody
+Z61 DPx4 work 13 iicmb_int_pkg 0 22 ^oKh_^4^9HaOaknU@o?Wo0
+R3
+R4
+!i122 272
+l0
+L102 4
+VJ57>RiJ3<dc=oolhV0fRR0
+!s100 Y]o=m<DLaY3iWkBQNJeHK2
+R8
+32
+R57
+!i10b 1
+R58
+R59
+R60
+!i113 0
+R13
+R14
+R15
+Eiicmb_m
+Z62 w1776561125
+R61
+Z63 DPx4 work 9 iicmb_pkg 0 22 NBL^W<@cdCDb@JV`_X`0Z1
+Z64 DPx4 ieee 11 numeric_std 0 22 m=kP7jRZW]kY;6MU;0z<22
+R3
+R4
+!i122 280
+R1
+Z65 8../rtl/iicmb_m.vhd
+Z66 F../rtl/iicmb_m.vhd
+l0
+Z67 L49 1
+V@[@[Dd2KOU:3O3DKEE6^U1
+!s100 ?7MA09NFnYU==cNIPo^4n0
+R8
+32
+R24
+!i10b 1
+Z68 !s108 1776627750.000000
+Z69 !s90 -cover|f|../rtl/iicmb_m.vhd|
+Z70 !s107 ../rtl/iicmb_m.vhd|
+!i113 0
+R13
+R14
+R15
+Astr
+R61
+R63
+R64
+R3
+R4
+DEx4 work 7 iicmb_m 0 22 @[@[Dd2KOU:3O3DKEE6^U1
+!i122 280
+l237
+L109 244
+VA6mEP2OnbI<1IJD=dT@Yo0
+!s100 59fO@jHTYSK=iR[lC]ZN03
+R8
+32
+R24
+!i10b 1
+R68
+R69
+R70
+!i113 0
+R13
+R14
+R15
+Eiicmb_m_wb
+R62
+R3
+R4
+!i122 283
+R1
+Z71 8../rtl/iicmb_m_wb.vhd
+Z72 F../rtl/iicmb_m_wb.vhd
+l0
+R7
+VV9`SDcigBRKe3i?NUCfoC3
+!s100 g6kJ9locAPBP=3kSz@?2K2
+R8
+32
+Z73 !s110 1776627751
+!i10b 1
+Z74 !s108 1776627751.000000
+Z75 !s90 -cover|f|../rtl/iicmb_m_wb.vhd|
+Z76 !s107 ../rtl/iicmb_m_wb.vhd|
+!i113 0
+R13
+R14
+R15
+Astr
+R3
+R4
+DEx4 work 10 iicmb_m_wb 0 22 V9`SDcigBRKe3i?NUCfoC3
+!i122 283
+l218
+L100 212
+V_RLSRDJZA66BjI@[=YLI;1
+!s100 1m0VL?CnYSzkh8M^M6m^e2
+R8
+32
+R73
+!i10b 1
+R74
+R75
+R76
+!i113 0
+R13
+R14
+R15
+Piicmb_pkg
+R64
+R3
+R4
+!i122 273
+R62
+R1
+Z77 8../rtl/iicmb_pkg.vhd
+Z78 F../rtl/iicmb_pkg.vhd
+l0
+L46 59
+VNBL^W<@cdCDb@JV`_X`0Z1
+!s100 D>E`7UCeEjAd6A5:RPoc`3
+R8
+32
+b1
+R57
+!i10b 1
+R58
+Z79 !s90 -cover|f|../rtl/iicmb_pkg.vhd|
+Z80 !s107 ../rtl/iicmb_pkg.vhd|
+!i113 0
+R13
+R14
+R15
+Bbody
+R63
+R64
+R3
+R4
+!i122 273
+l0
+L108 41
+VQMSoVc[G^1A@>W3fn7_PA3
+!s100 T?z;SZdPMjLD=d_VfNXni2
+R8
+32
+R57
+!i10b 1
+R58
+R79
+R80
+!i113 0
+R13
+R14
+R15
+Embit
+R62
+R61
+R3
+R4
+!i122 275
+R1
+Z81 8../rtl/mbit.vhd
+Z82 F../rtl/mbit.vhd
+l0
+L47 1
+VOC]z`jaI5oH1P0LBGk`h60
+!s100 aP7Kz75h=UF8SmWW4g4bT2
+R8
+32
+R9
+!i10b 1
+R10
+Z83 !s90 -cover|f|../rtl/mbit.vhd|
+Z84 !s107 ../rtl/mbit.vhd|
+!i113 0
+R13
+R14
+R15
+Artl
+R61
+R3
+R4
+DEx4 work 4 mbit 0 22 OC]z`jaI5oH1P0LBGk`h60
+!i122 275
+l233
+L99 434
+V8iz2Z]XoTJS?zz]=4aTm82
+!s100 Q`fNQ8KAA8Jo5D]T7^j991
+R8
+32
+R9
+!i10b 1
+R10
+R83
+R84
+!i113 0
+R13
+R14
+R15
+Embyte
+R62
+R61
+R63
+R64
+R3
+R4
+!i122 274
+R1
+Z85 8../rtl/mbyte.vhd
+Z86 F../rtl/mbyte.vhd
+l0
+R67
+VR>B5_9NIP4hOQ8XMkzcj73
+!s100 >A]09zUOlfkA`;iS3Sk9@1
+R8
+32
+R9
+!i10b 1
+R58
+Z87 !s90 -cover|f|../rtl/mbyte.vhd|
+Z88 !s107 ../rtl/mbyte.vhd|
+!i113 0
+R13
+R14
+R15
+Artl
+R61
+R63
+R64
+R3
+R4
+DEx4 work 5 mbyte 0 22 R>B5_9NIP4hOQ8XMkzcj73
+!i122 274
+l134
+L92 313
+V?PY2ze9M2=J7XXzZ41<8T3
+!s100 6]DECWdiDMigc[UJYRbfg2
+R8
+32
+R9
+!i10b 1
+R58
+R87
+R88
+!i113 0
+R13
+R14
+R15
+Xncsu_pkg
+!i114 1
+2/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/ncsu_pkg.sv
+R32
+!s110 1776627744
+!i10b 1
+!s100 _eU@DCkJonW@KD5bhF=9l2
+IQSZ2hk0eD;^TJ[DoMeRHQ2
+S1
+R1
+w1772640934
+8/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/ncsu_pkg.sv
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/ncsu_pkg.sv
+R48
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_pkg_version.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_typedefs.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_void.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_object.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_config_db.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_configuration.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_transaction.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_component_base.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_component.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_object_wrapper.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_object_factory.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_object_registry.svh
+!i122 266
+R49
+VQSZ2hk0eD;^TJ[DoMeRHQ2
+R40
+r1
+!s85 0
+31
+Z89 !s108 1776627744.000000
+!s107 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_object_registry.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_object_factory.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_object_wrapper.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_component.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_component_base.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_transaction.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_configuration.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_config_db.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_object.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_void.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_typedefs.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/src/ncsu_pkg_version.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/ncsu_macros.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/ncsu_pkg.sv|
+!s90 +incdir+/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/ncsu_pkg.sv|
+!i113 0
+R44
+!s92 +incdir+/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R45
+Toptimized_debug_top_tb
+!i145 1
+!s11d i2cmb_env_pkg /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/work 2 wb_if 1 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/work i2c_if 1 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/work 
+!s11d wb_pkg /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/work 1 wb_if 1 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/work 
+!s11d i2c_pkg /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/work 1 i2c_if 1 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/work 
+!s11d ncsu_pkg /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/work 2 wb_if 1 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/work i2c_if 1 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/work 
+!i144 0
+!s110 1776627753
+V>DBH^ALS59k`=b_0lAZ8Z1
+04 3 4 work top fast 0
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+!s135 nogc
+o+acc
+R45
+noptimized_debug_top_tb
+OL;O;2026.1;84
+Eregblock
+R62
+R64
+R63
+R3
+R4
+!i122 281
+R1
+Z90 8../rtl/regblock.vhd
+Z91 F../rtl/regblock.vhd
+l0
+L96 1
+V2aATGPKF1_:9ZXV8KUDNN3
+!s100 ziXazTS?;C9@zD8CC1DOo2
+R8
+32
+R24
+!i10b 1
+R68
+Z92 !s90 -cover|f|../rtl/regblock.vhd|
+Z93 !s107 ../rtl/regblock.vhd|
+!i113 0
+R13
+R14
+R15
+Artl
+R64
+R63
+R3
+R4
+DEx4 work 8 regblock 0 22 2aATGPKF1_:9ZXV8KUDNN3
+!i122 281
+l154
+L138 173
+VdUNlR8BibF]ZQCh;Ad^1Q3
+!s100 OflKfWgThUSROb:`;3e=70
+R8
+32
+R24
+!i10b 1
+R68
+R92
+R93
+!i113 0
+R13
+R14
+R15
+vtop
+Z94 2../testbench/top.sv
+R32
+R33
+R34
+R54
+Z95 DXx4 work 13 i2cmb_env_pkg 0 22 bo;GI0B?D>LA7IO<084m=0
+DXx4 work 11 top_sv_unit 0 22 jRYT5j`T^m9c`3:42EXjP3
+Z96 !s110 1776627752
+R36
+r1
+!s85 0
+!i10b 1
+!s100 `^Ja^G7P2YlXCLLC2Zf?z1
+I_bT=]VcCTNX]K>ZX7=VZA1
+!s105 top_sv_unit
+S1
+R1
+w1776626850
+Z97 8../testbench/top.sv
+Z98 F../testbench/top.sv
+F../testbench/i2cmb_fsm_coverage.svh
+!i122 284
+L0 8 255
+R40
+31
+R74
+Z99 !s107 ../testbench/i2cmb_fsm_coverage.svh|../testbench/top.sv|
+Z100 !s90 -sv|+incdir+/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg|../testbench/top.sv|
+!i113 0
+R51
+R52
+R45
+Xtop_sv_unit
+R94
+R32
+R33
+R34
+R54
+R95
+R96
+VjRYT5j`T^m9c`3:42EXjP3
+r1
+!s85 0
+!i10b 1
+!s100 i@ocelR^=NN:d61gY:YBN0
+IjRYT5j`T^m9c`3:42EXjP3
+!i103 1
+S1
+R1
+w1776626636
+R97
+R98
+!i122 284
+R46
+R40
+31
+R74
+R99
+R100
+!i113 0
+R51
+R52
+R45
+Ywb_if
+2/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_if.sv
+R32
+Z101 !s110 1776627745
+!i10b 1
+!s100 S@QG@Hzn4Pz@E8Ed9zVY43
+Idd;5I4BR8[Z@Tn=OJm?K22
+S1
+R1
+w1772640944
+8/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_if.sv
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_if.sv
+!i122 267
+R49
+R36
+R40
+r1
+!s85 0
+31
+R89
+!s107 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_if.sv|
+!s90 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_if.sv|
+!i113 0
+R44
+R45
+Xwb_pkg
+!i114 1
+2/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/wb_pkg.sv
+R53
+R32
+R33
+R101
+!i10b 1
+!s100 i4MDzTQeAEToVJdVTRSi62
+I3KHZ[Waa60E:Sh4`6fE381
+S1
+R1
+w1774812126
+8/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/wb_pkg.sv
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/wb_pkg.sv
+R48
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_transaction.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_configuration.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_coverage.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_driver.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_monitor.svh
+F/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_agent.svh
+!i122 268
+R49
+V3KHZ[Waa60E:Sh4`6fE381
+R40
+r1
+!s85 0
+31
+R50
+!s107 /mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_agent.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_monitor.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_driver.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_coverage.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_configuration.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/src/wb_transaction.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg/ncsu_macros.svh|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/wb_pkg.sv|
+!s90 -sv|+incdir+/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/ncsu_pkg|/mnt/ncsudrive/i/idatta2/lab_1_provided_files/ece745_projects/project_benches/proj_4/sim/../../../verification_ip/interface_packages/wb_pkg/wb_pkg.sv|
+!i113 0
+R51
+R52
+R45
+Ewishbone
+Z102 w1776561124
+R3
+R4
+!i122 282
+R1
+Z103 8../rtl/wishbone.vhd
+Z104 F../rtl/wishbone.vhd
+l0
+R7
+VSf`oCM4lNm`iQHj;m@4nT0
+!s100 L<ilz[D_VLmD_@WgSgof52
+R8
+32
+R73
+!i10b 1
+R68
+Z105 !s90 -cover|f|../rtl/wishbone.vhd|
+Z106 !s107 ../rtl/wishbone.vhd|
+!i113 0
+R13
+R14
+R15
+Artl
+R3
+R4
+DEx4 work 8 wishbone 0 22 Sf`oCM4lNm`iQHj;m@4nT0
+!i122 282
+l79
+L74 58
+VacfA=UP<FBbWREn]dcPYJ3
+!s100 Yme<`JdhUhb9UIKNm=jTo3
+R8
+32
+R73
+!i10b 1
+R68
+R105
+R106
+!i113 0
+R13
+R14
+R15

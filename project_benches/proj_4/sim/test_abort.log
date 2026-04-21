@@ -1,0 +1,91 @@
+# ** Note: (vsim-220) '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/modelsim.ini' is used as the ini file.
+# vsim -64 -c -coverage -onfinish stop -classdebug -permit_unmatched_virtual_intf -sv_seed 700 "+TEST_TYPE=abort_test" optimized_debug_top_tb -do "set IterationLimit 140000;          coverage attribute -name TESTNAME -value test_abort;          coverage save -onexit test_abort.ucdb;          run -all; quit -f" -l test_abort.log 
+# Start time: 15:43:41 on Apr 19,2026
+# //  Questa Sim-64
+# //  Version 2026.1 linux_x86_64 Jan 25 2026
+# //
+# // Unpublished work. Copyright 2026 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.wb_if(fast)
+# Loading work.i2c_if(fast)
+# Loading work.ncsu_pkg(fast)
+# Loading work.i2c_pkg(fast)
+# Loading work.wb_pkg(fast)
+# Loading work.i2cmb_env_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.wb_if(fast__2)
+# Loading work.i2c_if_sv_unit(fast)
+# Loading work.i2c_if(fast__2)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.wishbone(rtl)#1
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.regblock(rtl)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+# Loading work.mbyte(rtl)#1
+# Loading work.mbit(rtl)#1
+# Loading work.conditioner_mux(str)#1
+# Loading work.conditioner(str)#1
+# Loading work.filter(rtl)#1
+# Loading work.bus_state(rtl)#1
+# set IterationLimit 140000
+# 140000
+#           coverage attribute -name TESTNAME -value test_abort
+#           coverage save -onexit test_abort.ucdb
+#           run -all
+# ----------------------------------------------------------------
+# //  NCSU Package 
+# //  Version 1.0a
+# ----------------------------------------------------------------
+# 
+# 
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment.wb_agent called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment.i2c_agent called
+# i2cmb_generator: TEST_TYPE = abort_test
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x00   actual=0x00 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x01   actual=0x01 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x02   actual=0x02 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x03   actual=0x03 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xaa   actual=0xaa 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xab   actual=0xab 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xac   actual=0xac 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xad   actual=0xad 
+# ASSERT PASS [assert_IRQ_is_set] at time 158502500
+# ASSERT PASS [assert_IRQ_is_set] at time 158503500
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x20   actual=0x20 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x21   actual=0x21 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x22   actual=0x22 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x23   actual=0x23 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xaa   actual=0xaa 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xab   actual=0xab 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xac   actual=0xac 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xad   actual=0xad 
+# i2cmb_generator: abort_test complete
+# SCOREBOARD SUMMARY : PASS=16  FAIL=0
+# ** Note: $finish    : ../testbench/top.sv(116)
+#    Time: 3169845 ns  Iteration: 1  Instance: /top
+# Break in NamedBeginStat test_flow at ../testbench/top.sv line 116
+# Stopped at ../testbench/top.sv line 116
+#  quit -f
+# 
+# Coverage saving has been started
+# Coverage database has been saved successfully.
+# End time: 15:43:43 on Apr 19,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

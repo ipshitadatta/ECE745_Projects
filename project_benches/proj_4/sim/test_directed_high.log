@@ -1,0 +1,113 @@
+# ** Note: (vsim-220) '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/modelsim.ini' is used as the ini file.
+# vsim -64 -c -coverage -onfinish stop -classdebug -permit_unmatched_virtual_intf -sv_seed 200 "+TEST_TYPE=directed_high" optimized_debug_top_tb -do "set IterationLimit 140000;          coverage attribute -name TESTNAME -value test_directed_high;          coverage save -onexit test_directed_high.ucdb;          run -all; quit -f" -l test_directed_high.log 
+# Start time: 15:42:58 on Apr 19,2026
+# //  Questa Sim-64
+# //  Version 2026.1 linux_x86_64 Jan 25 2026
+# //
+# // Unpublished work. Copyright 2026 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.wb_if(fast)
+# Loading work.i2c_if(fast)
+# Loading work.ncsu_pkg(fast)
+# Loading work.i2c_pkg(fast)
+# Loading work.wb_pkg(fast)
+# Loading work.i2cmb_env_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.wb_if(fast__2)
+# Loading work.i2c_if_sv_unit(fast)
+# Loading work.i2c_if(fast__2)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.wishbone(rtl)#1
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.regblock(rtl)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+# Loading work.mbyte(rtl)#1
+# Loading work.mbit(rtl)#1
+# Loading work.conditioner_mux(str)#1
+# Loading work.conditioner(str)#1
+# Loading work.filter(rtl)#1
+# Loading work.bus_state(rtl)#1
+# set IterationLimit 140000
+# 140000
+#           coverage attribute -name TESTNAME -value test_directed_high
+#           coverage save -onexit test_directed_high.ucdb
+#           run -all
+# ----------------------------------------------------------------
+# //  NCSU Package 
+# //  Version 1.0a
+# ----------------------------------------------------------------
+# 
+# 
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment.wb_agent called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of i2cmb_test.i2cmb_environment.i2c_agent called
+# i2cmb_generator: TEST_TYPE = directed_high
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x00   actual=0x00 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x04   actual=0x04 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x08   actual=0x08 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x0c   actual=0x0c 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x10   actual=0x10 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x14   actual=0x14 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x18   actual=0x18 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x1c   actual=0x1c 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x20   actual=0x20 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x24   actual=0x24 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x28   actual=0x28 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x2c   actual=0x2c 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x30   actual=0x30 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x34   actual=0x34 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x38   actual=0x38 
+# SCOREBOARD PASS : op=WRITE addr=0x55  predicted=0x3c   actual=0x3c 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xa0   actual=0xa0 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xa1   actual=0xa1 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xa2   actual=0xa2 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xa3   actual=0xa3 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xa4   actual=0xa4 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xa5   actual=0xa5 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xa6   actual=0xa6 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xa7   actual=0xa7 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xa8   actual=0xa8 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xa9   actual=0xa9 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xaa   actual=0xaa 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xab   actual=0xab 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xac   actual=0xac 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xad   actual=0xad 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xae   actual=0xae 
+# SCOREBOARD PASS : op=READ  addr=0x55  predicted=0xaf   actual=0xaf 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x20   actual=0x20 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x21   actual=0x21 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x22   actual=0x22 
+# SCOREBOARD PASS : op=WRITE addr=0x22  predicted=0x23   actual=0x23 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xaa   actual=0xaa 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xab   actual=0xab 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xac   actual=0xac 
+# SCOREBOARD PASS : op=READ  addr=0x22  predicted=0xad   actual=0xad 
+# i2cmb_generator: directed_high complete
+# SCOREBOARD SUMMARY : PASS=40  FAIL=0
+# ** Note: $finish    : ../testbench/top.sv(116)
+#    Time: 7941685 ns  Iteration: 1  Instance: /top
+# Break in NamedBeginStat test_flow at ../testbench/top.sv line 116
+# Stopped at ../testbench/top.sv line 116
+#  quit -f
+# 
+# Coverage saving has been started
+# Coverage database has been saved successfully.
+# End time: 15:43:00 on Apr 19,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

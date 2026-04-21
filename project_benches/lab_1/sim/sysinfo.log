@@ -1,0 +1,21 @@
+CPU Arch: x86_64
+Product Name: Red Hat Enterprise Linux 8.10 (Ootpa)
+Kernel Type: linux
+Kernel Version: 4.18.0-553.105.1.el8_10.x86_64
+Host Name: grendel51.ece.ncsu.edu
+CPU Info: model name	: Intel(R) Xeon(R) Gold 6246R CPU @ 3.40GHz
+
+GPU Info: N/A
+GPU RAM: N/A
+Starting RAM Info: 
+              total        used        free      shared  buff/cache   available
+Mem:          503Gi       3.1Gi       493Gi        15Mi       6.4Gi       497Gi
+Swap:          63Gi          0B        63Gi
+
+Ending RAM Info: 
+              total        used        free      shared  buff/cache   available
+Mem:          503Gi       3.8Gi       488Gi        16Mi        10Gi       496Gi
+Swap:          63Gi          0B        63Gi
+              total        used        free      shared  buff/cache   available
+Mem:          503Gi       1.6Gi       494Gi        23Mi       6.6Gi       498Gi
+Swap:          63Gi          0B        63Gi
